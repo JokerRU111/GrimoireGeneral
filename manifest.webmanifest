@@ -8,7 +8,7 @@
   "theme_color": "#241a2b",
   "icons": [
     {
-      "src": "https://jokerru111.github.io/grimoire/icon.png",
+      "src": "./icon.png",
       "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any maskable"
